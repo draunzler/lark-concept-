@@ -1,0 +1,29 @@
+# lark.py - Voice-driven PC Automation Requirements
+# ===================================================
+
+# Core ML/AI Dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+transformers>=4.40.0
+accelerate>=0.20.0
+
+# Audio Processing
+sounddevice>=0.4.6
+numpy>=1.24.0
+
+# Image Processing
+Pillow>=10.0.0
+
+# Automation & UI
+pyautogui>=0.9.54
+pyperclip>=1.8.2
+
+# Windows-specific (required for Win32 APIs)
+pywin32>=306
+
+# Optional (for .env file support)
+python-dotenv>=1.0.0
+
+# Note: qwen_asr.py is a local module and must be in the same directory
+# Download from: https://github.com/QwenLM/Qwen-Audio or implement locally
